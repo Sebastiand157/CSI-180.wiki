@@ -42,7 +42,7 @@ This model has 9 pieces that I need to print which are:
 8. FronteVr4_torre (Yet to Print)
 9. SilentModule_Option01 (Yet to Print)
 
-Besides these nine pieces that I need to print out. I also need to place an order for a **Silicone Tube** and a **Mini Submersible Pump**. These two pieces along with the 3d print will allow this project to function and be successful. These pieces will be water proof so that will not be an issue or worry for me. The only issue is that it will be a plug in the wall tabletop water fountain. In order to make it portable I would need to have a battery, with a pump that connects to something like an Arduino that I would have to code. This is something that I could do to upgrade this 3d model if I had enough time to do.
+Besides these nine pieces that I need to print out. I also need to place an order for a **Silicone Tube ($12)** and a **Mini Submersible Pump ($10)**. These two pieces along with the 3d print will allow this project to function and be successful. These pieces will be water proof so that will not be an issue or worry for me. The only issue is that it will be a plug in the wall tabletop water fountain. In order to make it portable I would need to have a battery, with a pump that connects to something like an Arduino that I would have to code. This is something that I could do to upgrade this 3d model if I had enough time to do.
 
 ### Update V1
 
