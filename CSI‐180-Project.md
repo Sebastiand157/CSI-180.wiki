@@ -1,0 +1,44 @@
+# TableTop Water Fountain
+
+Hello! my name is Sebastian Dominguez, and I am taking a course (CSI-180) at Champlain college. This course allows you to explore you creative freedom in 3d printing, coding, sottering, and more. I decided to go the 3d printing route because I always wanted to use one, and I thought this project would be the perfect idea.
+
+### Instructions
+
+So essentially for this course, we are using the entire to create a project that we can present at the very end of the semester. I felt as though a tabletop water fountain would be a good project to were it wouldn't take a lot of time, and I also wouldn't be able to finish it in just a week either.
+
+### Getting Started!
+
+Okay, so, I know that for the entire semester I have to create a 3d printed tabletop water fountain, but I have no clue what I am doing so I need to do some research and start planning in order to start getting this project done.
+
+In order to start this project I need to answer the following questions:
+* Where can I get access to a 3d printer?
+* Will the material be water proof?
+* What else will I need besides a 3d printer to make this work?
+* If I finish to early what changes/additions can I make?
+* How much money will I need to invest?
+
+So the main thing that I needed was to access a 3d printer. Champlain college is thankfully partnered with this company that has this place called "The Generator" this place offers free membership for college students, and here you have access to lazer cutting, wood cutting, sottering, sewing, and most importantly, 3d printing!!
+
+I immediately scheduled an appointment to begin my project and here are the results
+
+### Post Visit of the Generator
+
+So, after speaking with staff and looking at different models. This is the one that I have selected!
+
+![image](https://github.com/Sebastiand157/CSI-180/assets/113308434/4e58d3bc-593d-4ce7-b070-4d8af1511ffc)
+
+Before I attempt to build my own model, I would like to at least be able to print and use a pre made model to gain some experience 3d printing.
+
+This model has 9 pieces that I need to print which are:
+1. 20mmTestCube_repaired
+2. FronteVr4_basin
+3. FronteVr4_basin_v2
+4. FronteVr4_conector_torre
+5. FronteVr4_conector_torre_a
+6. FronteVr4_top
+7. FronteVr4_top_basin
+8. FronteVr4_torre
+9. SilentModule_Option01
+
+Besides these nine pieces that I need to print out. I also need to place an order for a **Silicone Tube** and a **Mini Submersible Pump**. These two pieces along with the 3d print will allow this project to function and be successful. The only issue is that it will be a plug in the wall tabletop water fountain. In order to make it portable I would need to have a battery, with a pump that connects to something like an Arduino that I would have to code. This is something that I could do to upgrade this 3d model if I had enough time to do.
+
