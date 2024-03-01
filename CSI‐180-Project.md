@@ -19,6 +19,8 @@ In order to start this project I need to answer the following questions:
 
 So the main thing that I needed was to access a 3d printer. Champlain college is thankfully partnered with this company that has this place called "The Generator" this place offers free membership for college students, and here you have access to lazer cutting, wood cutting, sottering, sewing, and most importantly, 3d printing!!
 
+Side Note: Before you can do anything there, you need to attend an orientation. After you have done that along with filling out some simple paper work you are good to either print on your own, or schedule hours for help with your project which is exactly what I did.
+
 I immediately scheduled an appointment to begin my project and here are the results
 
 ### Post Visit of the Generator
@@ -30,15 +32,18 @@ So, after speaking with staff and looking at different models. This is the one t
 Before I attempt to build my own model, I would like to at least be able to print and use a pre made model to gain some experience 3d printing.
 
 This model has 9 pieces that I need to print which are:
-1. 20mmTestCube_repaired
-2. FronteVr4_basin
-3. FronteVr4_basin_v2
-4. FronteVr4_conector_torre
-5. FronteVr4_conector_torre_a
-6. FronteVr4_top
-7. FronteVr4_top_basin
-8. FronteVr4_torre
-9. SilentModule_Option01
+1. 20mmTestCube_repaired (Yet to Print)
+2. FronteVr4_basin (Yet to Print)
+3. FronteVr4_basin_v2 (Yet to Print)
+4. FronteVr4_conector_torre (Yet to Print)
+5. FronteVr4_conector_torre_a (Yet to Print)
+6. FronteVr4_top (Yet to Print)
+7. FronteVr4_top_basin (Piece Printed Feb 23rd 2024)
+8. FronteVr4_torre (Yet to Print)
+9. SilentModule_Option01 (Yet to Print)
 
-Besides these nine pieces that I need to print out. I also need to place an order for a **Silicone Tube** and a **Mini Submersible Pump**. These two pieces along with the 3d print will allow this project to function and be successful. The only issue is that it will be a plug in the wall tabletop water fountain. In order to make it portable I would need to have a battery, with a pump that connects to something like an Arduino that I would have to code. This is something that I could do to upgrade this 3d model if I had enough time to do.
+Besides these nine pieces that I need to print out. I also need to place an order for a **Silicone Tube** and a **Mini Submersible Pump**. These two pieces along with the 3d print will allow this project to function and be successful. These pieces will be water proof so that will not be an issue or worry for me. The only issue is that it will be a plug in the wall tabletop water fountain. In order to make it portable I would need to have a battery, with a pump that connects to something like an Arduino that I would have to code. This is something that I could do to upgrade this 3d model if I had enough time to do.
 
+### Update V1
+
+For now this is all the information I have for this project. I will update this page as the project continues to progress!
