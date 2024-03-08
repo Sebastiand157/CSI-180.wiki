@@ -49,7 +49,21 @@ Besides these nine pieces that I need to print out. I also need to place an orde
 
 The pump and the silicone tube have arrived. I have printed out the FronteVr4_top on March 4th. My goal between the next two weeks will be getting the remaining pieces printed, this way I can begin troubleshooting other issues, and possible get my project from a plug in the wall to a completely portable one with batteries.
 
-Updated March 8th
+I never added the website I was using to print this project, so the website/url for this print is: 
+
+thingiverse.com/thing:3788457
+or you can click here to take you to the website: [Click Here!](http://thingiverse.com/thing:3788457)
+
+I also purchased this small model from CVS as an inspiration for an end goal. This is an image of what it looks like.
+
+![image](https://github.com/Sebastiand157/CSI-180/assets/113308434/67d7f91d-3165-4aac-b14e-fefd2d7489ae)
+
+Possibly to add some difficulty, I will be looking into designing my own model on a website called OnShape!
+
+I had my generator orientation on Feb 28th, 2024 from 5.30 to 6pm. This orientation was led by a wonderful staff member named Josephine Bunnell.
+
+
+_**Updated March 8th**_
 
 ### Update V2
 
