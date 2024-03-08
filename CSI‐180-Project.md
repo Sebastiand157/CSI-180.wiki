@@ -62,6 +62,7 @@ Possibly to add some difficulty, I will be looking into designing my own model o
 
 I had my generator orientation on Feb 28th, 2024 from 5.30 to 6pm. This orientation was led by a wonderful staff member named Josephine Bunnell.
 
+Lastly I will also at some point be posting a picture of each piece that I have printed.
 
 _**Updated March 8th**_
 
