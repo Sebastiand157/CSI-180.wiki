@@ -37,13 +37,20 @@ This model has 9 pieces that I need to print which are:
 3. FronteVr4_basin_v2 (Yet to Print)
 4. FronteVr4_conector_torre (Yet to Print)
 5. FronteVr4_conector_torre_a (Yet to Print)
-6. FronteVr4_top (Yet to Print)
+6. FronteVr4_top (Piece Printed March 4th 2024)
 7. FronteVr4_top_basin (Piece Printed Feb 23rd 2024)
 8. FronteVr4_torre (Yet to Print)
 9. SilentModule_Option01 (Yet to Print)
 
 Besides these nine pieces that I need to print out. I also need to place an order for a **Silicone Tube ($12)** and a **Mini Submersible Pump ($10)**. These two pieces along with the 3d print will allow this project to function and be successful. These pieces will be water proof so that will not be an issue or worry for me. The only issue is that it will be a plug in the wall tabletop water fountain. In order to make it portable I would need to have a battery, with a pump that connects to something like an Arduino that I would have to code. This is something that I could do to upgrade this 3d model if I had enough time to do.
 
+
 ### Update V1
+
+The pump and the silicone tube have arrived. I have printed out the FronteVr4_top on March 4th. My goal between the next two weeks will be getting the remaining pieces printed, this way I can begin troubleshooting other issues, and possible get my project from a plug in the wall to a completely portable one with batteries.
+
+Updated March 8th
+
+### Update V2
 
 For now this is all the information I have for this project. I will update this page as the project continues to progress!
